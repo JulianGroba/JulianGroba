@@ -16,7 +16,9 @@ En **INECO** construyo add-ins de escritorio en **C#/.NET** que publican el mode
 | --- | --- |
 | **[VisorGuBIMGal](https://github.com/JulianGroba/VisorGuBIMGal)** | Visor BIM/GIS 100 % en cliente: IFC vía WASM, federación de modelos, WMS/WMTS con Leaflet, Cesium opcional y export a DXF. |
 | **[cervia](https://juliangroba.github.io/cervia/)** | Web pública + área de socios + prototipo de app Android para la Asociación Cervexeira Viguesa. |
+| **[lib_gami]((https://juliangroba.github.io/lib_gami/))** | Web pública para la Librería GAMI. |
 | **[sampleappIFCjs](https://github.com/JulianGroba/sampleappIFCjs)** | Banco de pruebas con IFC.js / web-ifc. |
+
 
 ## Stack
 
